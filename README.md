@@ -178,7 +178,7 @@ http://localhost:8080
 ## 🧪 Sample API Request
 
 ```
-GET http://localhost:8080/rewards/C1?startDate=2026-01-01&endDate=2026-03-31
+GET http://localhost:8080/rewards/C1?startDate=2025-01-01&endDate=2025-03-31
 ```
 
 ---
@@ -187,12 +187,13 @@ GET http://localhost:8080/rewards/C1?startDate=2026-01-01&endDate=2026-03-31
 
 ```json
 {
-  "customerId": "C1",
-  "monthlyRewards": {
-    "JANUARY": 120,
-    "FEBRUARY": 90
-  },
-  "totalRewards": 210
+    "customerId": "C1",
+    "monthlyRewards": {
+        "MARCH": 250,
+        "JANUARY": 90,
+        "FEBRUARY": 25
+    },
+    "totalRewards": 365
 }
 ```
 
